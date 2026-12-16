@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grocery-budget-planner.craftplanner.workers.dev/sitemap.xml
