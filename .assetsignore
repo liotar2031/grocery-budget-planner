@@ -7,3 +7,4 @@ build.py
 scripts/
 vercel.json
 assets/css/
+.wrangler
